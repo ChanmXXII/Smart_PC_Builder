@@ -1,0 +1,18 @@
+id,name,socket,cores,arch,power,tier
+1,Intel Core i3-12100F,LGA1700,4,Alder Lake,89,30
+2,AMD Ryzen 5 5600,AM4,6,Zen 3,88,42
+3,Intel Core i5-12400F,LGA1700,6,Alder Lake,117,45
+4,AMD Ryzen 7 5700X,AM4,8,Zen 3,88,48
+5,Intel Core i5-14400F,LGA1700,10,Raptor Lake Refresh,148,55
+6,AMD Ryzen 9 5900X,AM4,12,Zen 3,142,58
+7,AMD Ryzen 5 7600,AM5,6,Zen 4,88,64
+8,AMD Ryzen 5 9600X,AM5,6,Zen 5,88,68
+9,AMD Ryzen 7 7700X,AM5,8,Zen 4,142,70
+10,Intel Core Ultra 5 245K,LGA1851,14,Arrow Lake,159,70
+11,Intel Core i5-14600K,LGA1700,14,Raptor Lake Refresh,181,72
+12,Intel Core Ultra 7 265K,LGA1851,20,Arrow Lake,250,80
+13,Intel Core i7-14700K,LGA1700,20,Raptor Lake Refresh,253,82
+14,Intel Core i9-14900K,LGA1700,24,Raptor Lake Refresh,253,88
+15,AMD Ryzen 7 7800X3D,AM5,8,Zen 4,162,90
+16,AMD Ryzen 9 9950X,AM5,16,Zen 5,230,92
+17,AMD Ryzen 7 9800X3D,AM5,8,Zen 5,162,100

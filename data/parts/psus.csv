@@ -1,0 +1,12 @@
+id,name,wattage,size,efficiency
+1,MSI MAG A550BN 550W 80+ Bronze,550,ATX,bronze
+2,MSI MAG A650BN 650W 80+ Bronze,650,ATX,bronze
+3,MSI MAG A750GL PCIE5 750W 80+ Gold,750,ATX,gold
+4,MSI MAG A850GL PCIE5 850W 80+ Gold,850,ATX,gold
+5,Corsair RM850x (2024) 850W,850,ATX,
+6,Corsair RM1000e (2023) 1000W 80+ Gold,1000,ATX,gold
+7,Montech CENTURY II 1200W 80+ Gold,1200,ATX,gold
+8,Corsair HX1500i (2023) 1500W 80+ Platinum,1500,ATX,platinum
+9,Corsair SF750 (2024) 750W 80+ Platinum,750,SFX,platinum
+10,Lian Li SP850 850W 80+ Gold,850,SFX,gold
+11,Corsair SF1000 (2024) 1000W 80+ Platinum,1000,SFX,platinum

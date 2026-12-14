@@ -1,0 +1,14 @@
+id,name,max_board,max_gpu,max_radiator,psu_size
+1,Cooler Master MasterBox Q300L,MICRO_ATX,360,240,ATX
+2,Thermaltake Versa H18,MICRO_ATX,350,240,ATX
+3,Lian Li A3-mATX,MICRO_ATX,415,360,ATX
+4,Jonsbo D31 MESH,MICRO_ATX,400,240,ATX
+5,NZXT H5 Flow (2024),ATX,365,360,ATX
+6,Fractal Design Pop Air,ATX,405,280,ATX
+7,Montech AIR 903 MAX,ATX,400,360,ATX
+8,Corsair 3500X,ATX,400,360,ATX
+9,Corsair 4000D Airflow,ATX,360,360,ATX
+10,Lian Li LANCOOL 216,ATX,392,360,ATX
+11,Fractal Design North,ATX,355,360,ATX
+12,Fractal Design Ridge PCIe 4.0,MINI_ITX,335,0,SFX
+13,Lian Li A4-H20 A4,MINI_ITX,322,240,SFX

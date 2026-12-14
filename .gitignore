@@ -1,5 +1,15 @@
+# Build output
+build/
 *.exe
+*.o
+
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Downloaded dataset (tools/build_parts.py)
 .cache/
-build/
+
+.DS_Store

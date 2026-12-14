@@ -1,0 +1,12 @@
+id,name,capacity,interface,power,tier
+1,Kingston NV3 500GB,500,PCIe 4.0 X4,5,40
+2,Crucial P3 1TB,1000,PCIe 3.0 X4,5,45
+3,Kingston NV3 1TB,1000,PCIe 4.0 X4,5,55
+4,Crucial P3 Plus 2TB,2000,PCIe 4.0 X4,6,60
+5,Samsung 990 EVO 2TB,2000,PCIe 5.0 X2,6,68
+6,Samsung 990 Pro 1TB,1000,PCIe 4.0 X4,7,78
+7,SK Hynix Platinum P41 2TB,2000,PCIe 4.0 X4,7,82
+8,Crucial T500 2TB,2000,PCIe 4.0 X4,7,82
+9,Samsung 990 Pro 2TB,2000,PCIe 4.0 X4,8,85
+10,Samsung 990 Pro 4TB,4000,PCIe 4.0 X4,9,88
+11,Crucial T705 2TB,2000,PCIe 5.0 X4,11,100
