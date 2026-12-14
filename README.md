@@ -13,9 +13,16 @@ A desktop PC-build planner with a **C++ engine** and a Python window. You pick 8
 - **Suggestions you can apply.** Warnings (GPU holding the CPU back, cooler too weak), savings (cheaper board, RAM or PSU) and upgrades within +$100. Every suggestion is checked first, so applying one never breaks the build.
 - **Real parts.** 108 parts from an open dataset of PCPartPicker listings, with search and sorting.
 
-| Locked parts show the reason | Finished build with suggestions |
+## Screenshots
+
+| Step 1: every CPU, sorted by performance | Search inside a step |
 |:---:|:---:|
-| <img src="media/locked_parts.png" width="420"> | <img src="media/suggestions.png" width="420"> |
+| <img src="media/start.png" width="420"> | <img src="media/search.png" width="420"> |
+| **Locked parts show the reason** | **Change an earlier step: parts that no longer fit are removed, with a note** |
+| <img src="media/locked_parts.png" width="420"> | <img src="media/changed_cpu.png" width="420"> |
+
+<p align="center"><img src="media/suggestions.png" width="860" alt="Finished build with warnings, savings and upgrades"><br>
+<em>Finished build: power budget, score, warnings, and savings or upgrades you can apply with one click</em></p>
 
 ## How it works
 
