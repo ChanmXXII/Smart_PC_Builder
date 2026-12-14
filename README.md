@@ -1,6 +1,8 @@
-# Smart PC Architect
+# Smart PC Builder
 
 A desktop PC-build planner with a **C++ engine** and a Python window. You pick 8 parts one step at a time. Parts that don't fit are locked and tell you why. When the build is done, it checks the power budget, warns about bottlenecks and suggests cheaper or faster swaps that you can apply with one click.
+
+Course project for **Object Oriented Programming (IGS2930)**, Inha University, Spring 2026.
 
 <p align="center"><img src="media/demo.gif" width="860" alt="Picking a full build and applying a suggestion"></p>
 
@@ -31,7 +33,7 @@ A desktop PC-build planner with a **C++ engine** and a Python window. You pick 8
                 │
       ┌─────────┴─────────┐
       │    C++ engine     │   part classes, compatibility rules,
-      │ build/pc_architect│   power math, score, suggestions
+      │ build/pc_builder  │   power math, score, suggestions
       └───┬───────────┬───┘
           │           │
    console mode    JSON mode  ◄──── app/ui.py (customtkinter window)
@@ -43,10 +45,10 @@ The **C++ engine is the only place the rules live.** The window asks it "which p
 You can also use the engine on its own:
 
 ```bash
-./build/pc_architect                       # interactive console
-./build/pc_architect options 2 7           # boards that fit CPU #7 (JSON)
-./build/pc_architect evaluate 7 4 6 9 13 3 10 3
-./build/pc_architect report 7 4 6 9 13 3 10 3   # same check, as text
+./build/pc_builder                       # interactive console
+./build/pc_builder options 2 7           # boards that fit CPU #7 (JSON)
+./build/pc_builder evaluate 7 4 6 9 13 3 10 3
+./build/pc_builder report 7 4 6 9 13 3 10 3   # same check, as text
 ```
 
 ### OOP design
@@ -87,7 +89,7 @@ You need a C++14 compiler (GCC 6+, Clang, or Visual Studio 2017+) and Python 3.9
 ```bash
 # 1. Build the engine
 cmake -B build && cmake --build build
-#    or without CMake:   mkdir build && g++ -std=c++14 -O2 src/*.cpp -o build/pc_architect
+#    or without CMake:   mkdir build && g++ -std=c++14 -O2 src/*.cpp -o build/pc_builder
 
 # 2. Start the window
 pip install -r app/requirements.txt
@@ -99,7 +101,7 @@ python tests/test_engine.py
 
 **On Windows you can just double-click `run.bat`:** it builds the engine if needed, installs customtkinter and opens the window.
 
-On Windows the engine is `build\pc_architect.exe` (or `build\Release\` with Visual Studio). The window finds either.
+On Windows the engine is `build\pc_builder.exe` (or `build\Release\` with Visual Studio). The window finds either.
 
 ## The parts data
 

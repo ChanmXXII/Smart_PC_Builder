@@ -1,10 +1,10 @@
-// Smart PC Architect: pick 8 parts, every choice checked for compatibility,
+// Smart PC Builder: pick 8 parts, every choice checked for compatibility,
 // then get the total, the power budget and suggestions.
 //
-//   pc_architect                          interactive console
-//   pc_architect info                     JSON: steps + price date
-//   pc_architect options STEP [ids...]    JSON: parts for STEP (1-8), checked against the earlier ids
-//   pc_architect evaluate ids...          JSON: totals, problems, suggestions
+//   pc_builder                          interactive console
+//   pc_builder info                     JSON: steps + price date
+//   pc_builder options STEP [ids...]    JSON: parts for STEP (1-8), checked against the earlier ids
+//   pc_builder evaluate ids...          JSON: totals, problems, suggestions
 //   add --data DIR to any of them if the data folder isn't found automatically
 #include "report.h"
 #include <cstdlib>
@@ -44,7 +44,7 @@ int jsonError(const std::string& msg, int code) {
 // ------------------------------------------------------------ interactive console
 int runConsole(const Database& db) {
     std::cout << "============================================================\n"
-              << "  SMART PC ARCHITECT  (prices as of " << db.pricesDate << ")\n"
+              << "  SMART PC BUILDER  (prices as of " << db.pricesDate << ")\n"
               << "============================================================\n"
               << "Pick one part per step. Locked parts show why they don't fit.\n"
               << "Type the number, 'b' to go back a step, or 'q' to quit.\n";

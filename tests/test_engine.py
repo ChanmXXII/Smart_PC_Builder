@@ -5,7 +5,7 @@
 import json, os, random, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXE = os.path.join(ROOT, 'build', 'pc_architect' + ('.exe' if os.name == 'nt' else ''))
+EXE = os.path.join(ROOT, 'build', 'pc_builder' + ('.exe' if os.name == 'nt' else ''))
 DATA = os.path.join(ROOT, 'data')
 
 

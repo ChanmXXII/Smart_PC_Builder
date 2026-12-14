@@ -1,10 +1,10 @@
-"""Smart PC Architect: desktop window.
+"""Smart PC Builder: desktop window.
 
     pip install customtkinter
     python app/ui.py
 
 The window never decides what fits: every list and every check comes from the
-C++ engine (build/pc_architect), so the app and the engine can't disagree.
+C++ engine (build/pc_builder), so the app and the engine can't disagree.
 """
 import json
 import os
@@ -17,9 +17,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, 'data')
 EXE = '.exe' if os.name == 'nt' else ''
 ENGINE_CANDIDATES = [
-    os.path.join(ROOT, 'build', 'pc_architect' + EXE),
-    os.path.join(ROOT, 'build', 'Release', 'pc_architect' + EXE),   # Visual Studio
-    os.path.join(ROOT, 'build', 'Debug', 'pc_architect' + EXE),
+    os.path.join(ROOT, 'build', 'pc_builder' + EXE),
+    os.path.join(ROOT, 'build', 'Release', 'pc_builder' + EXE),   # Visual Studio
+    os.path.join(ROOT, 'build', 'Debug', 'pc_builder' + EXE),
 ]
 
 STEPS = ['CPU', 'Motherboard', 'RAM', 'SSD', 'GPU', 'Cooler', 'Case', 'PSU']
@@ -75,7 +75,7 @@ class App(ctk.CTk):
         super().__init__()
         ctk.set_appearance_mode('dark')
         ctk.set_default_color_theme('blue')
-        self.title('Smart PC Architect')
+        self.title('Smart PC Builder')
         self.geometry('1280x780')
         self.minsize(1100, 680)
 
@@ -103,7 +103,7 @@ class App(ctk.CTk):
         bar = ctk.CTkFrame(self, corner_radius=0, height=64)
         bar.grid(row=0, column=0, columnspan=3, sticky='ew')
         bar.grid_columnconfigure(1, weight=1)
-        ctk.CTkLabel(bar, text='Smart PC Architect', font=ctk.CTkFont(size=22, weight='bold')).grid(
+        ctk.CTkLabel(bar, text='Smart PC Builder', font=ctk.CTkFont(size=22, weight='bold')).grid(
             row=0, column=0, padx=20, pady=(12, 0), sticky='w')
         ctk.CTkLabel(bar, text=f'Pick 8 parts. Everything is checked as you go.  ·  Prices as of {self.prices_date}',
                      text_color=MUTED).grid(row=1, column=0, padx=20, pady=(0, 10), sticky='w')
