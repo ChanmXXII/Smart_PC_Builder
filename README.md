@@ -90,6 +90,8 @@ python app/ui.py
 python tests/test_engine.py
 ```
 
+**On Windows you can just double-click `run.bat`:** it builds the engine if needed, installs customtkinter and opens the window.
+
 On Windows the engine is `build\pc_architect.exe` (or `build\Release\` with Visual Studio). The window finds either.
 
 ## The parts data
