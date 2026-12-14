@@ -75,12 +75,12 @@ This started as a course project ([first version in the history](../../commit/0a
 
 ## Run it
 
-You need a C++17 compiler and Python 3.9+.
+You need a C++14 compiler (GCC 6+, Clang, or Visual Studio 2017+) and Python 3.9+.
 
 ```bash
 # 1. Build the engine
 cmake -B build && cmake --build build
-#    or without CMake:   mkdir build && g++ -std=c++17 -O2 src/*.cpp -o build/pc_architect
+#    or without CMake:   mkdir build && g++ -std=c++14 -O2 src/*.cpp -o build/pc_architect
 
 # 2. Start the window
 pip install -r app/requirements.txt
@@ -124,4 +124,4 @@ media/          screenshots and demo GIF
 
 ## Tech
 
-C++17 · CMake · Python · customtkinter · CSV data pipeline
+C++14 · CMake · Python · customtkinter · CSV data pipeline
